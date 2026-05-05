@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #1abc9c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 15px;
+
+}
+
+.login-container {
+    background-color: #fff;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px 1px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.login-container .titel {
+    height: 120px;
+    background: #16a085;
+    border-radius: 5px 5px 0 0;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: 650;
+}
+
+form {
+    padding: 25px 30px;
+}
+
+form .row {
+    height: 60px;
+    margin-top: 15px;
+    position: relative;
+}
+
+form .row i {
+    position: absolute;
+    width: 55px;
+    height: 100%;
+    color: #fff;
+    background: #16a085;
+    border-radius: 5px 0 0 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #16a085;
+}
+
+form .row input {
+    height: 100%;
+    width: 100%;
+    padding-left: 70px;
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+form .row input:focus {
+    border-color: #16a085;
+    box-shadow: 0 0 5px rgba(22, 160, 133, 0.5);
+}
+
+form .row input::placeholder {
+    color: #16a085;
+    opacity: 0.3;
+}
+
+form .forget-pass {
+    margin-top: 10px;
+}
+
+form .forget-pass a {
+    color: #16a085;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+form .forget-pass a:hover {
+    text-decoration: underline;
+}
+
+form .button input[type="submit"] {
+    margin-top: 20px;
+    color: #fff;
+    background: #16a085;
+    padding-left: 0;
+    font-size: 20px;
+    font-weight: 500;
+    border: 1px solid #16a085;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form .button input[type="submit"]:hover {
+    background: #12876f;
+}
+
+form .signup-link {
+    text-align: center;
+    margin-top: 45px;
+    font-size: 17px;
+}
+
+form .signup-link a {
+    color: #16a085;
+    text-decoration: none;
+}
+
+form .signup-link a:hover {
+    text-decoration: underline;
+}
